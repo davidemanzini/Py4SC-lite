@@ -1,0 +1,77 @@
+axes.titlesize : 11
+axes.labelsize : 11
+lines.linewidth : 0.6
+lines.markersize : 3
+xtick.labelsize : 11
+ytick.labelsize : 11
+legend.fontsize : 9
+figure.titlesize: 11
+
+
+font.family:  DejaVu Sans
+text.usetex:  True
+font.style:   normal
+font.variant: normal
+font.weight:  normal
+font.stretch: normal
+font.size:    11
+
+
+xtick.top:           True    # draw ticks on the top side
+xtick.bottom:        True    # draw ticks on the bottom side
+xtick.major.size:    4     # major tick size in points
+xtick.minor.size:    1.5       # minor tick size in points
+xtick.major.width:   0.4     # major tick width in points
+xtick.minor.width:   0.2     # minor tick width in points
+xtick.direction:     in      # direction: {in, out, inout}
+xtick.minor.visible: True    # visibility of minor ticks on x-axis
+
+
+ytick.left:	         True
+ytick.right:         True    # draw ticks on the right side
+ytick.major.size:    4     # major tick size in points
+ytick.minor.size:    1.5       # minor tick size in points
+ytick.major.width:   0.4     # major tick width in points
+ytick.minor.width:   0.2     # minor tick width in points
+ytick.direction:     in      # direction: {in, out, inout}
+ytick.minor.visible: True    # visibility of minor ticks on y-axis
+
+## The figure subplot parameters.  All dimensions are a fraction of the figure width and height.
+#figure.subplot.left:   0.125  # the left side of the subplots of the figure
+#figure.subplot.right:  0.9    # the right side of the subplots of the figure
+figure.subplot.bottom: 0.08   # the bottom of the subplots of the figure
+figure.subplot.top:    0.98   # the top of the subplots of the figure
+#figure.subplot.wspace: 0.08    # the amount of width reserved for space between subplots,
+figure.subplot.hspace: 0.08    # the amount of height reserved for space between subplots,
+
+
+
+
+
+## Dimensions as fraction of font size:
+legend.borderpad:     0.4  # border whitespace
+legend.labelspacing:  0.5  # the vertical space between the legend entries
+legend.handlelength:  1.5  # the length of the legend lines
+#legend.handleheight:  0.7  # the height of the legend handle
+legend.handletextpad: 0.6  # the space between the legend line and legend text
+#legend.borderaxespad: 0.5  # the border between the axes and legend edge
+legend.columnspacing: 1.5  # column separation
+
+figure.figsize:     4.1, 3  # figure size in inches
+figure.dpi       : 200      # figure dots per inch
+savefig.dpi      : 300
+     
+
+axes.formatter.use_mathtext: True
+
+axes.prop_cycle : cycler(color=[[0.,         0.33333333, 0.64313725],[0.23137255, 0.50980392, 0.28235294],[0.75686275, 0.07058824, 0.12156863],[0.27450980392156865, 0.5098039215686274, 0.7058823529411765],[0.62745098, 0.32941176, 0.70980392],[0.8549019607843137, 0.6470588235294118, 0.12549019607843137]])
+
+
+errorbar.capsize: 3
+
+
+axes3d.grid:    False # display grid on 3D axes
+
+#axes3d.xaxis.panecolor:    (0.95, 0.95, 0.95, 0.1)  # background pane on 3D axes
+#axes3d.yaxis.panecolor:    (0.90, 0.90, 0.90, 0.1)  # background pane on 3D axes
+#axes3d.zaxis.panecolor:    (0.925, 0.925, 0.925, 0.1)  # background pane on 3D axes

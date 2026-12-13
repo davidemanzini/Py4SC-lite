@@ -1,0 +1,99 @@
+MMS1_FPI_BRST_L2_DES-MOMS
+	Ne, 		 mms1_des_numberdensity_brst
+	Ne_err,      mms1_des_numberdensity_err_brst        
+	Ve, 		 mms1_des_bulkv_gse_brst
+	Ve_err,      mms1_des_bulkv_err_brst				
+	Ve_spintone, mms1_des_bulkv_spintone_gse_brst
+	Pe, 		 mms1_des_prestensor_gse_brst
+	Pe_err,      mms1_des_prestensor_err_brst
+	he, 		 mms1_des_heatq_gse_brst
+	he_err,      mms1_des_heatq_err_brst
+	Te_para, 	 mms1_des_temppara_brst
+	Te_perp,	 mms1_des_tempperp_brst
+	Te_tensor,   mms1_des_temptensor_gse_brst
+	e_omni, 	 mms1_des_energyspectr_omni_brst
+	Ve_DBCS,     mms1_des_bulkv_dbcs_brst
+	Ve_spintone_DBCS, mms1_des_bulkv_spintone_dbcs_brst
+&
+MMS1_FPI_BRST_L2_DIS-MOMS
+	Ni, 		 mms1_dis_numberdensity_brst
+	Ni_err,      mms1_dis_numberdensity_err_brst        
+	Vi, 		 mms1_dis_bulkv_gse_brst
+	Vi_err,      mms1_dis_bulkv_err_brst				
+	Vi_spintone, mms1_dis_bulkv_spintone_gse_brst
+	Pi, 		 mms1_dis_prestensor_gse_brst
+	Pi_err,      mms1_dis_prestensor_err_brst
+	hi, 		 mms1_dis_heatq_gse_brst
+	hi_err,      mms1_dis_heatq_err_brst
+	Ti_para, 	 mms1_dis_temppara_brst
+	Ti_perp,	 mms1_dis_tempperp_brst
+	Ti_tensor,   mms1_dis_temptensor_gse_brst
+	i_omni, 	 mms1_dis_energyspectr_omni_brst
+	Vi_DBCS,     mms1_dis_bulkv_dbcs_brst
+	Vi_spintone_DBCS, mms1_dis_bulkv_spintone_dbcs_brst
+&
+MMS1_FPI_FAST_L2_DIS-MOMS
+	Ni_S,        mms1_dis_numberdensity_fast
+	Vi_S,        mms1_dis_bulkv_gse_fast
+	Ti_paraS,    mms1_dis_temppara_fast
+	Ti_perpS,    mms1_dis_tempperp_fast
+&
+MMS1_FGM_BRST_L2
+	B,		mms1_fgm_b_gse_brst_l2_clean
+	sat_pos,	mms1_fgm_r_gse_brst_l2
+	FlagB,		mms1_fgm_flag_brst_l2
+&
+MMS1_EDP_FAST_L2_DCE
+	E,	mms1_edp_dce_gse_fast_l2
+	E_DSL, mms1_edp_dce_dsl_fast_l2
+	FlagE, mms1_edp_quality_fast_l2
+&
+MMS1_EDP_BRST_L2_DCE 
+	E_HF, 	  mms1_edp_dce_gse_brst_l2
+	E_HF_DSL, mms1_edp_dce_dsl_brst_l2
+	FlagE_HF, mms1_edp_quality_brst_l2
+&
+MMS1_EDP_FAST_L2_SCPOT
+	sc_pot,	 	 mms1_edp_scpot_fast_l2
+&
+MMS1_EDP_BRST_L2_SCPOT
+	sc_pot_brst,  mms1_edp_scpot_brst_l2
+&
+MMS1_FPI_BRST_L2_DES-DIST
+	eVDF, 		mms1_des_dist_brs
+	eVDF_err,   mms1_des_disterr_brst
+	eVDF_phi,   mms1_des_phi_brst
+	eVDF_E, 	mms1_des_energy_brst
+&
+MMS1_FPI_BRST_L2_DIS-DIST
+	iVDF, 		mms1_dis_dist_brs
+	iVDF_err,   mms1_dis_disterr_brst
+	iVDF_phi,   mms1_dis_phi_brst
+	iVDF_E, 	mms1_dis_energy_brst
+&
+MMS1_SCM_BRST_L2_SCB
+	B_SC,		mms1_scm_acb_gse_scb_brst_l2
+	FlagB_SC,   	mms1_scm_qf_scm123_scb_brst_l2
+&
+MMS1_SCM_BRST_L2_SCHB
+	B_SCB,		mms1_scm_acb_gse_schb_brst_l2
+&
+MMS1_EDP_SRVY_L2_HFESP
+	E_SP, 		mms1_edp_hfesp_srvy_l2
+&
+MMS1_ASPOC_SRVY_L2
+	ASPOC, mms1_aspoc_ionc
+&
+MMS1_FGM_SRVY_L2
+	B_S, mms1_fgm_b_gse_srvy_l2_clean
+&
+MMS1_MEC_BRST_L2_EPHT89D
+quat_eci2dbcs, mms1_mec_quat_eci_to_dbcs
+quat_eci2dsl,  mms1_mec_quat_eci_to_dsl
+quat_eci2gse,  mms1_mec_quat_eci_to_gse
+&
+MMS1_MEC_SRVY_L2_EPHT89D
+quat_eci2dbcsLR, mms1_mec_quat_eci_to_dbcs
+quat_eci2dslLR,  mms1_mec_quat_eci_to_dsl
+quat_eci2gseLR,  mms1_mec_quat_eci_to_gse
+&

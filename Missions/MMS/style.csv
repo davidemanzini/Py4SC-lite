@@ -1,0 +1,23 @@
+Field,Plot_tipe,color scheme,components,labels
+B,line,def,3,$B_x$,$B_y$,$B_z$
+Ni,line,k,1,$n_i$
+Ne,line,r,1,$n_e$
+Vi,line,def,3,$V^i_{x}$,$V^i_{y}$,$V^i_{z}$
+Ve,line,def,3,$V^e_{x}$,$V^e_{y}$,$V^e_{z}$
+Vi_spintone,line,def,3,$Vi_{st,x}$,$Vi_{st,y}$,$Vi_{st,z}$
+Ve_spintone,line,def,3,$Ve_{st,x}$,$Vi_{st,y}$,$Vi_{st,z}$
+i_omni,spectrogram,viridis
+e_omni,spectrogram,viridis
+Ti,line,maroon,1,$T_i$
+Te,line,seagreen,1,$T_e$
+E,line,def,3,$E_x$,$E_y$,$E_z$
+Te_para,line,navy,1,$Te_\parallel$
+Te_perp,line,firebrick,1,$Te_\perp$
+Ti_para,line,navy,1,$Ti_\parallel$
+Ti_perp,line,firebrick,1,$Ti_\perp$
+sat_pos,line,def,3,X,Y,Z
+magB,line,k,1,$|B|$
+J,line,def,3,$J_x$,$J_y$,$J_z$
+B_SC,line,def,3,$B_x$,$B_y$,$B_z$
+FlagB_SC,line,k,1,'$Q_B$'
+E_SP,spectrogram,viridis
